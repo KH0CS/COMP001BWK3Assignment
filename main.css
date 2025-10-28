@@ -1,21 +1,18 @@
 
 
-nav {
-  float: left;
-  width: 200px;
-}
+ 
 
 main {
   display: flex;
   float: left;
 }
 
-section {
-  flex-basis: 50%;
-  min height: 10mm
+
+
+footer {
+  boarder-top: 2px solid #000;
 }
 
-aside {
- flex-basis: 50%;
- float: left;
+nav, section, aside {
+  flex-basis: 700px;
 }
