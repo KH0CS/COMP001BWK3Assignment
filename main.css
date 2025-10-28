@@ -1,0 +1,21 @@
+
+
+nav {
+  float: left;
+  width: 200px;
+}
+
+main {
+  display: flex;
+  float: left;
+}
+
+section {
+  flex-basis: 50%;
+  min height: 10mm
+}
+
+aside {
+ flex-basis: 50%;
+ float: left;
+}
